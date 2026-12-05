@@ -1,0 +1,16 @@
+CHANGELOG.md
+  h_1db6e0082f9759 5-7
+package.json
+  h_1db6e0082f9759 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e6c495075e0b9a727710c4312f18dca6289a2bac",
+  "prompts": {},
+  "humans": {
+    "h_1db6e0082f9759": {
+      "author": "赖豪达 <472023527@qq.com>"
+    }
+  }
+}
