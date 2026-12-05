@@ -1,0 +1,11 @@
+{
+  "name": "agentteams-loop-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Closed-loop demo: issue -> fix -> PR -> release -> verify",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test test/",
+    "release": "node scripts/release.js"
+  }
+}
