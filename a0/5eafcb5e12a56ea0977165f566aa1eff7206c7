@@ -1,0 +1,24 @@
+CHANGELOG.md
+  h_1db6e0082f9759 1-4
+README.md
+  h_1db6e0082f9759 1-14
+package.json
+  h_1db6e0082f9759 1-11
+scripts/release.js
+  h_1db6e0082f9759 1-4
+src/sum.js
+  h_1db6e0082f9759 1-8
+test/sum.test.js
+  h_1db6e0082f9759 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a05eafcb5e12a56ea0977165f566aa1eff7206c7",
+  "prompts": {},
+  "humans": {
+    "h_1db6e0082f9759": {
+      "author": "赖豪达 <472023527@qq.com>"
+    }
+  }
+}
