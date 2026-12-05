@@ -1,0 +1,18 @@
+VERSION
+  h_1db6e0082f9759 1
+src/range.js
+  h_1db6e0082f9759 1-8
+test/range.test.js
+  h_1db6e0082f9759 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c2691428a497acf1f7d5fdb6c1ff290e52350431",
+  "prompts": {},
+  "humans": {
+    "h_1db6e0082f9759": {
+      "author": "赖豪达 <472023527@qq.com>"
+    }
+  }
+}
