@@ -1,0 +1,14 @@
+src/sum.js
+  h_1db6e0082f9759 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a2b03caa348aa328c2e821dc60f4417d216f5ed2",
+  "prompts": {},
+  "humans": {
+    "h_1db6e0082f9759": {
+      "author": "赖豪达 <472023527@qq.com>"
+    }
+  }
+}
